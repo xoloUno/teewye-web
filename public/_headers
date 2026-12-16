@@ -1,0 +1,7 @@
+/.well-known/apple-app-site-association
+  Content-Type: application/json
+
+# An equipment code's ID is in the address, so never pass the address on.
+/a/*
+  Referrer-Policy: no-referrer
+  X-Robots-Tag: noindex
